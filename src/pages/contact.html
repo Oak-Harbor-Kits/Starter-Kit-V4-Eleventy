@@ -1,14 +1,14 @@
 ---
-layout: 'base.html'
-description: 'Meta description for the page'
-metaTitle: 'Title that shows up on google searches'
-tagTitle: 'Contact'
-preloadImg: '/images/cabinets2-1920w.webp'
-preloadCSS: '/css/contact.css'
-permalink: 'contact/'
+layout: "base.html"
+description: "Meta description for the page"
+metaTitle: "Title that shows up on google searches"
+tagTitle: "Contact"
+preloadImg: "/images/cabinets2-1920w.webp"
+preloadCSS: "/css/contact.css"
+permalink: "contact/"
 eleventyNavigation:
-    key: Contact
-    order: 600
+  key: Contact
+  order: 600
 ---
 
 <!-- Enter html code below -->
@@ -19,7 +19,8 @@ eleventyNavigation:
 
 <section id="int-hero">
   <h1 id="home-h">Contact Us</h1>
-  {% image '.src/images/wapato-lake-tacoma-wa-896x671.bk.jpg', 'wapato', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
+  {% image './src/images/wapato-lake-tacoma-wa-896x671.bk.jpg', 'wapato', '',
+  'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
 </section>
 
 <!-- ============================================ -->
@@ -33,41 +34,74 @@ eleventyNavigation:
         <span class="cs-topper">Contact</span>
         <h2 class="cs-title">Get in Touch</h2>
         <p class="cs-text">
-                    Who is SENCo? YOU are SENCo, & the very best part of the South End Neighborhood Council district.  You care about your neighborhood & we do, too!  What do you think would make the South End a better place to live? Let us know! Make a positive impact in your community by showing up & sharing out. By working together we can make the South End better for everyone!
-                </p>
+          Who is SENCo? YOU are SENCo, & the very best part of the South End
+          Neighborhood Council district. You care about your neighborhood & we
+          do, too! What do you think would make the South End a better place to
+          live? Let us know! Make a positive impact in your community by showing
+          up & sharing out. By working together we can make the South End better
+          for everyone!
+        </p>
       </div>
       <label>
-                Name
-                <input required type="text" id="name" name="name" placeholder="Name">
+        Name
+        <input required type="text" id="name" name="name" placeholder="Name" />
       </label>
       <label>
-                Email
-                <input required type="text" id="email" name="email" placeholder="Email">
+        Email
+        <input
+          required
+          type="text"
+          id="email"
+          name="email"
+          placeholder="Email"
+        />
       </label>
       <label>
-                Phone
-                <input required type="text" id="phone" name="phone" placeholder="Phone">
+        Phone
+        <input
+          required
+          type="text"
+          id="phone"
+          name="phone"
+          placeholder="Phone"
+        />
       </label>
       <label>
-                How Did You Find Us
-                <input type="text" id="find" name="find-us" placeholder="How did you find us?">
+        How Did You Find Us
+        <input
+          type="text"
+          id="find"
+          name="find-us"
+          placeholder="How did you find us?"
+        />
       </label>
       <label class="cs-label-message">
-                Message
-                <textarea required name="Message" id="message" placeholder="Write message..."></textarea>
+        Message
+        <textarea
+          required
+          name="Message"
+          id="message"
+          placeholder="Write message..."
+        ></textarea>
       </label>
       <button class="cs-button-solid" type="submit">Submit Message</button>
     </form>
     <div class="cs-right-section">
       <!--Email-->
       <span class="cs-header">Email</span>
-      <a class="cs-link" href="mailto:support@yourdomain.com">senco253@gmail.com</a>
+      <a class="cs-link" href="mailto:support@yourdomain.com"
+        >senco253@gmail.com</a
+      >
       <!--Address-->
       <span class="cs-header">Address</span>
-      <a class="cs-link" href="">Fire Station #8 4911 S Alaska Street, <span class="cs-block">Tacoma, WA, 98418</span></a>
+      <a class="cs-link" href=""
+        >Fire Station #8 4911 S Alaska Street,
+        <span class="cs-block">Tacoma, WA, 98418</span></a
+      >
 
       <!-- Background Image-->
-      {% image '.src/images/south-tacoma-tacoma-wa-neighborhoodphoto.jpg', 'neighborhood', '', 'lazy'%}
+      {% image './src/images/south-tacoma-tacoma-wa-neighborhoodphoto.jpg',
+      'neighborhood', '', 'lazy'%}
     </div>
   </div>
 </section>
