@@ -3,7 +3,7 @@ layout: "base.html"
 description: "SENCo 253 Tacoma"
 metaTitle: "South End Neighborhood Council in Tacoma WA"
 tagTitle: "Pixel Perfect Websites"
-preloadImg: "/images/landing-1920w.webp"
+preloadImg: "/src/assets/images/transparentlogo.png"
 preloadCSS: "/css/local.css"
 permalink: "/"
 eleventyNavigation:
@@ -45,7 +45,7 @@ eleventyNavigation:
   </div>
 
   <!-- Background Image -->
-  {% image './src/images/south-tacoma-tacoma-wa-neighborhoodphoto.jpg',
+  {% image './src/assets/images/south-tacoma-tacoma-wa-neighborhoodphoto.jpg',
   'mountains', 'cs-picture', 'eager', '(max-width: 400px) 400px, (max-width:
   850px) 850px, 1920px'%}
 </section>
@@ -61,7 +61,7 @@ eleventyNavigation:
       <img
         aria-hidden="true"
         decoding="async"
-        src="/images/003-light-bulb.png"
+        src="/assets/images/SENCoImages/003-light-bulb.png"
         alt="appliance"
         width="48"
         height="48"
@@ -87,10 +87,10 @@ eleventyNavigation:
     </picture>
     <h2>Walking Tours</h2>
     <p>
-      Monthly walks around South End neighborhoods @ 9am-11am on Saturdays. We
-      take infrastructure notes for the area as we pick up litter along the way.
-      💚Tea for walks is generously provided by South 38th & G Street
-      Starbucks💚
+      Join us on our monthly walks around South End neighborhoods at 9 am - 11
+      am on Saturdays. We take infrastructure notes for the area as we pick up
+      litter along the way. 💚 Tea for our walks is generously provided by South
+      38th & G Street Starbucks 💚
     </p>
   </div>
   <div class="card">
@@ -104,11 +104,13 @@ eleventyNavigation:
         height="48"
       />
     </picture>
-    <h2>Charlotte's Blueberry Park</h2>
+    <h2>Local Greenspaces</h2>
     <p>
-      A food forest and community garden circles park renovation is underway in
-      partnership with MetroParks. Sign up to claim a fruit tree guild for your
-      community group or family!
+      A food forest with community garden circles is being added to Charlotte's
+      Blueberry Park in partnership with MetroParks. 72nd and D Street has a new
+      tree line with flower meadows and planter boxes along the newly painted
+      street long retaining wall. Safeway on 55th Street now has a gorgeous
+      mural with a hegderow and wildflower meadow.
     </p>
   </div>
 </section>
@@ -121,9 +123,10 @@ eleventyNavigation:
   <div class="cs-container">
     <!-- Left Image Section -->
     <div class="cs-left">
-      {% image './src/images/56th-street-mural-2.jpeg', 'house', 'cs-picture
-      cs-picture1', 'lazy'%} {% image './src/images/Map.jpeg', 'house',
-      'cs-picture cs-picture2', 'lazy'%}
+      {% image './src/assets/images/56th-street-mural-2.jpeg', 'house',
+      'cs-picture cs-picture1', 'lazy'%} {% image
+      './src/assets/images/Map.jpeg', 'house', 'cs-picture cs-picture2',
+      'lazy'%}
     </div>
     <!-- Right Content Section-->
     <div class="cs-right">
@@ -185,9 +188,10 @@ eleventyNavigation:
   <div class="cs-container">
     <!-- Left Image Section -->
     <div class="cs-left">
-      {% image './src/images/wapato-lake-tacoma-wa-896x671.bk.jpg', 'house',
-      'cs-picture cs-picture1', 'lazy'%} {% image './src/images/Collage.png',
-      'house', 'cs-picture cs-picture2', 'lazy'%}
+      {% image './src/assets/images/wapato-lake-tacoma-wa-896x671.bk.jpg',
+      'house', 'cs-picture cs-picture1', 'lazy'%} {% image
+      './src/assets/images/Collage.png', 'house', 'cs-picture cs-picture2',
+      'lazy'%}
     </div>
     <!-- Right Content Section-->
     <div class="cs-right">
@@ -195,7 +199,10 @@ eleventyNavigation:
       <h2 class="cs-title">Join Our Hybrid Meetings</h2>
       <p class="cs-text">
         On the 1st Monday of the month come join us at 7 pm on Zoom or in person
-        at Tacoma Fire Station #8 How:
+        at Tacoma Fire Station #8
+      </p>
+      <p class="cs-text">
+        How:
         <a
           href="https://us02web.zoom.us/j/7832409538?pwd=dmtBb25STXgxUVFSQmhXWDBYOFpZdz09"
           >CLICK HERE</a
@@ -217,37 +224,40 @@ eleventyNavigation:
 
 <section id="gallery">
   <div class="cs-container">
-    <span class="cs-topper">Our Portfolio</span>
-    <h2 class="cs-title">Et orci volutpat, back up generator installations</h2>
+    <span class="cs-topper">Our Community</span>
+    <h2 class="cs-title">Sharing our greatest moments in Tacoma</h2>
     <div class="cs-image-group">
       <!-- Row 1-->
       <div class="cs-row cs-row-1">
-        {% image './src/images/portfolio/port1.jpg', 'new hallway', 'cs-picture
-        cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%} {% image
-        './src/images/portfolio/port4.jpg', 'new home construction', 'cs-picture
-        cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%} {% image
-        './src/images/portfolio/port7.jpg', 'building a new wall', 'cs-picture
-        cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image '.src/assets/images/portfolio/20230807_171205.jpg', 'new
+        hallway', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px,
+        400px'%} {% image './src/assets/images/portfolio/20241026_152540.jpg',
+        'new home construction', 'cs-picture cs-picture-2', 'lazy', '(max-width:
+        600px) 200px, 400px'%} {% image
+        './src/assets/images/portfolio/port7.jpg', 'building a new wall',
+        'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
         <!-- To add more images, copy and paste this row's picture tags here in order from cs-picture-1 to cs-picture-3 and they will maintain the same layout-->
       </div>
       <!-- Row 2 -->
       <div class="cs-row cs-row-2">
-        {% image './src/images/portfolio/port2.jpg', 'new kitchen', 'cs-picture
-        cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%} {% image
-        './src/images/portfolio/port5.jpg', 'apartment addition', 'cs-picture
-        cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%} {% image
-        './src/images/portfolio/port8.jpg', 'kew kitchen cabinets', 'cs-picture
-        cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/assets/images/portfolio/port2.jpg', 'new kitchen',
+        'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/assets/images/portfolio/port5.jpg', 'apartment
+        addition', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px,
+        400px'%} {% image './src/assets/images/portfolio/port8.jpg', 'kew
+        kitchen cabinets', 'cs-picture cs-picture-3', 'lazy', '(max-width:
+        600px) 200px, 400px'%}
         <!-- To add more images, copy and paste this row's picture tags here in order from cs-picture-1 to cs-picture-3 and they will maintain the same layout-->
       </div>
       <!-- Row 3 -->
       <div class="cs-row cs-row-3">
-        {% image './src/images/portfolio/port3.jpg', 'new kitchen', 'cs-picture
-        cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%} {% image
-        './src/images/portfolio/port6.jpg', 'apartment addition', 'cs-picture
-        cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%} {% image
-        './src/images/portfolio/port9.jpg', 'kew kitchen cabinets', 'cs-picture
-        cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/assets/images/portfolio/port3.jpg', 'new kitchen',
+        'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/assets/images/portfolio/port6.jpg', 'apartment
+        addition', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px,
+        400px'%} {% image './src/assets/images/portfolio/port9.jpg', 'kew
+        kitchen cabinets', 'cs-picture cs-picture-3', 'lazy', '(max-width:
+        600px) 200px, 400px'%}
 
         <!-- To add more images, copy and paste this row's picture tags here in order from cs-picture-1 to cs-picture-3 and they will maintain the same layout-->
       </div>
@@ -265,10 +275,11 @@ eleventyNavigation:
     <span class="cs-topper">Our Members</span>
     <h2 class="cs-title">Words From Our Council</h2>
     <p class="cs-text">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit dolor
-      volutpat porttitor sagittis nunc nisl. Sagittis sit pellentesque gravida
-      viverra. Leo ut sed euismod tortor risus et. Ornare non neque, leo,
-      ornare. Lorem ipsum dolor sit amet.
+      Our council members are unique individuals with their own values and
+      perspectives on how to make Tacoma the most welcoming, healthy, and
+      colorful place to live. We work together to improve the living conditions
+      of city residents in several different ways, but all of us collaborate for
+      the well being of Tacoma residents.
     </p>
     <ul class="cs-card-group">
       <!-- Review 1 -->
@@ -359,7 +370,7 @@ eleventyNavigation:
     </p>
     <a href="/contact" class="button-solid">Get an Estimate Now</a>
   </div>
-  {% image './src/images/cabinets2.jpg', 'kitchen cabinets', '', 'lazy',
+  {% image './src/assets/images/cabinets2.jpg', 'kitchen cabinets', '', 'lazy',
   '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
 </section>
 
