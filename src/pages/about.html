@@ -1,14 +1,14 @@
 ---
-layout: 'base.html'
+layout: "base.html"
 description: "The history of the South End Neighborhood Council"
-metaTitle: 'SENCo About'
-tagTitle: 'About'
-preloadImg: '/images/cabinets2-1920w.webp'
-preloadCSS: '/css/about.css'
-permalink: 'about/'
+metaTitle: "SENCo About"
+tagTitle: "About"
+preloadImg: "/src/assets/images/transparentlogo.png"
+preloadCSS: "/css/about.css"
+permalink: "about/"
 eleventyNavigation:
-    key: About Us
-    order: 200
+  key: About Us
+  order: 200
 ---
 
 <!-- Enter html code below -->
@@ -19,7 +19,9 @@ eleventyNavigation:
 
 <section id="int-hero">
   <h1 id="home-h">About Us</h1>
-  {% image './src/images/38th-street-from-above-lincoln-district-tacoma-scaled-1140x808.jpg', 'sunset', '', 'lazy', '(max-width: 850px) 850px, 1920px'%}
+  {% image
+  './src/assets/images/SENCoImages/38th-street-from-above-lincoln-district-tacoma-scaled-1140x808.jpg',
+  'sunset', '', 'lazy', '(max-width: 850px) 850px, 1920px'%}
 </section>
 
 <!-- ============================================ -->
@@ -30,27 +32,58 @@ eleventyNavigation:
   <div class="cs-container">
     <!-- Left Image Section -->
     <div class="cs-left">
-      {% image './src/images/56th-street-mural-2.jpeg', 'mural', 'cs-picture cs-picture1', 'lazy'%}
-      {% image './src/images/Map.jpeg', 'district map', 'cs-picture cs-picture2', 'lazy'%}
+      {% image
+      './src/assets/images/SENCoImages/38th-street-from-above-lincoln-district-tacoma-scaled-1140x808.jpg',
+      'mural', 'cs-picture cs-picture1', 'lazy'%} {% image
+      './src/assets/images/SENCoImages/Map.jpeg', 'district map', 'cs-picture
+      cs-picture2', 'lazy'%}
     </div>
     <!-- Right Content Section-->
     <div class="cs-right">
       <span class="cs-topper">About Us</span>
       <h2 class="cs-title">The South End Neighborhood Council</h2>
       <p class="cs-text">
-                SENCo is one of eight Neighborhood Councils formed by the City of Tacoma in 1992. We are an independent non-profit corporation that addresses issues and concerns at the neighborhood level and works cooperatively with neighborhood groups for the attainment of neighborhood goals. SENCo seeks to encourage the participation of all citizens in the governmental process and maximize the use of resources through the concepts of community and group organization through utilization of available services and funding sources. We believe quality of life within our neighborhoods is a common interest, and it is our goal to prioritize social and economic justice by building and maintaining relationships within our communities. SENCo aims to foster a partnership of open communications between all groups, the City of Tacoma (CoT), and its neighborhoods.
-            </p>
+        SENCo is one of eight Neighborhood Councils formed by the City of Tacoma
+        in 1992. We are an independent non-profit corporation that addresses
+        issues and concerns at the neighborhood level and works cooperatively
+        with neighborhood groups for the attainment of neighborhood goals. SENCo
+        seeks to encourage the participation of all citizens in the governmental
+        process and maximize the use of resources through the concepts of
+        community and group organization through utilization of available
+        services and funding sources. We believe quality of life within our
+        neighborhoods is a common interest, and it is our goal to prioritize
+        social and economic justice by building and maintaining relationships
+        within our communities. SENCo aims to foster a partnership of open
+        communications between all groups, the City of Tacoma (CoT), and its
+        neighborhoods.
+      </p>
       <p class="cs-text">
-                While SENCo Board Members must live within Neighborhood Council boundaries, the term “Neighborhood Council” not only includes the 11 SENCo Board Members, but all residents, property owners, business owners, and employees who live or work in Neighborhood Council boundaries.
-          We are Working Together to Make the South End Better …for everyone in the South End!
-            </p>
+        While SENCo Board Members must live within Neighborhood Council
+        boundaries, the term “Neighborhood Council” not only includes the 11
+        SENCo Board Members, but all residents, property owners, business
+        owners, and employees who live or work in Neighborhood Council
+        boundaries. We are Working Together to Make the South End Better …for
+        everyone in the South End!
+      </p>
       <div class="cs-flex-group">
         <p class="cs-flex-p">
-                    In September 1992, the City Council passed legislation designating eight Neighborhood Councils whose boundaries correspond to the City’s traditional planning areas. Each Neighborhood Council serves as an independent, non-profit citizen-based efforts for neighborhood improvement!
-                </p>
+          In September 1992, the City Council passed legislation designating
+          eight Neighborhood Councils whose boundaries correspond to the City’s
+          traditional planning areas. Each Neighborhood Council serves as an
+          independent, non-profit citizen-based efforts for neighborhood
+          improvement!
+        </p>
         <span class="cs-name">Andrea Haug</span>
         <span class="cs-job">Head Chair</span>
-        <img class="cs-quote-icon" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/SideBySide/quote-white.svg" alt="gavel" width="136" height="77">
+        <img
+          class="cs-quote-icon"
+          loading="lazy"
+          decoding="async"
+          src="https://csimg.nyc3.digitaloceanspaces.com/SideBySide/quote-white.svg"
+          alt="gavel"
+          width="136"
+          height="77"
+        />
       </div>
       <a href="" class="button-solid">More About Our Members</a>
     </div>
@@ -63,11 +96,18 @@ eleventyNavigation:
 
 <section id="cta">
   <div class="container">
-    <h2 class="title">Celebrating the <br> South End</h2>
+    <h2 class="title">
+      Celebrating the <br />
+      South End
+    </h2>
     <p>
-            The entire neighborhood benefits from a broad and diverse volunteer community to help develop projects and implement positive changes in the South End. Join SENCo and make meaningful connections with neighbors as we work towards a more livable, safe, and equitable city!
-        </p>
+      The entire neighborhood benefits from a broad and diverse volunteer
+      community to help develop projects and implement positive changes in the
+      South End. Join SENCo and make meaningful connections with neighbors as we
+      work towards a more livable, safe, and equitable city!
+    </p>
     <a href="/contact.html" class="button-solid">Volunteer</a>
   </div>
-  {% image './src/images/SouthEnd.jpeg', 'Love South End', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920'%}
+  {% image './src/assets/images/SENCoImages/SouthEnd.jpeg', 'Love South End',
+  '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920'%}
 </section>
